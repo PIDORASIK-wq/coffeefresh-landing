@@ -1,0 +1,7 @@
+[
+  {
+    "check": "split-pair",
+    "target": "section#visit > div.wrap > div.grid.grid--top",
+    "reason": "The visit panel is the left column (text), not a picture. The checker expects picture-left on every split, which would read backwards. The page follows sections.md section 4 Place: visit panel left, photo right."
+  }
+]

@@ -1,0 +1,11 @@
+{
+ "page": "index.html",
+ "url": null,
+ "root": null,
+ "kind": "place",
+ "category": "кофейня и фито-бар: кофе, фреши, смузи, чай",
+ "primary": "Как пройти",
+ "rounds": 3,
+ "start": "2026-12-03T15:32:50.071Z",
+ "by": "gate.mjs --start"
+}

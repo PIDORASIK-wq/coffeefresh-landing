@@ -1,0 +1,69 @@
+{
+ "palettes": [
+  "clay-pine",
+  "clay-pine",
+  "clay-pine"
+ ],
+ "types": [
+  "nunito",
+  "lora",
+  "source-serif"
+ ],
+ "dealt": [
+  "outfit",
+  "literata",
+  "albert"
+ ],
+ "moments": [
+  {
+   "id": "photo-chapters",
+   "at": "2026-12-03T15:33:01.764Z",
+   "seed": "eaf5f898"
+  },
+  {
+   "id": "picture-develops",
+   "at": "2026-12-03T17:00:17.438Z",
+   "seed": "94362712"
+  }
+ ],
+ "photos": [
+  {
+   "trade": "cafe",
+   "draft": true,
+   "lead": "m61716670",
+   "ids": [
+    "m61716670",
+    "m28989985",
+    "m187311853",
+    "m201752739",
+    "m61713103",
+    "m189498721",
+    "m62054123",
+    "m61712989",
+    "m147143898",
+    "m147143894",
+    "c141",
+    "m61714648"
+   ],
+   "sections": [
+    "hero",
+    "bar",
+    "bar",
+    "coffee",
+    "coffee",
+    "coffee",
+    "coffee",
+    "beans",
+    "beans",
+    "hands",
+    "hands",
+    "detail",
+    "detail",
+    "tea",
+    "fruit"
+   ],
+   "seed": "6635rs",
+   "at": "2026-12-03T15:33:44.641Z"
+  }
+ ]
+}
